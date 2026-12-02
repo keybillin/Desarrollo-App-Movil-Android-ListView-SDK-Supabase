@@ -22,5 +22,4 @@ Kotlin · ListView con adaptadores personalizados (BaseAdapter + ViewHolder) · 
 
 ## Documentación
 
-- [Guía paso a paso del código (PDF)](docs/Guia_Codigo_AppUTEQ.pdf): cada función, botón, texto, enlace y lista con su fragmento de código y para qué sirve.
 - [Plan de desarrollo](docs/plan/README.md).

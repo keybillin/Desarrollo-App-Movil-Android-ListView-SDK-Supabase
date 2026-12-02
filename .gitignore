@@ -8,3 +8,6 @@
 .externalNativeBuild
 .cxx
 /app/build
+
+# Guía PDF: solo local, no se sube
+*.pdf
