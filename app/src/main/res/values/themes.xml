@@ -1,0 +1,32 @@
+<resources>
+    <!-- Tema base: Material 3 claro, sin barra superior (el diseño no la tiene). -->
+    <style name="Theme.AppUTEQ" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/uteq_verde</item>
+        <item name="colorSecondary">@color/uteq_verde</item>
+        <item name="android:windowBackground">@color/blanco</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- Estilos reutilizables de los ítems -->
+    <style name="Uteq.Titulo" parent="">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/texto_titulo</item>
+    </style>
+
+    <style name="Uteq.Dato" parent="">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/texto_secundario</item>
+        <item name="android:drawablePadding">16dp</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+
+    <style name="Uteq.Enlace" parent="">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/enlace</item>
+        <item name="android:drawablePadding">16dp</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+    </style>
+</resources>

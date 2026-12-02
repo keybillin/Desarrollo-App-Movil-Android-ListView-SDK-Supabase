@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">App UTEQ</string>
+
+    <!-- Menú inferior -->
+    <string name="tab_noticias">Noticias</string>
+    <string name="tab_videos">Videos</string>
+    <string name="tab_revistas">Revistas</string>
+
+    <!-- Textos de cada ítem -->
+    <string name="publicada_el">Publicada el: %1$s</string>
+    <string name="publicado_el">Publicado el: %1$s</string>
+    <string name="anio_mes">Año: %1$d Mes %2$d</string>
+    <string name="pie">UTEQ 2025</string>
+
+    <!-- Estados -->
+    <string name="error_carga">No se pudo cargar. Revisa tu conexión.</string>
+    <string name="reintentar">Reintentar</string>
+    <string name="sin_app_para_abrir">No hay una app para abrir este enlace.</string>
+
+    <!-- Descripciones para accesibilidad -->
+    <string name="cd_logo_uteq">Logo de la UTEQ</string>
+    <string name="cd_escudo">Escudo de la UTEQ</string>
+    <string name="cd_youtube_uteq">YouTube UTEQ Noticias</string>
+    <string name="cd_portada">Imagen de portada</string>
+</resources>

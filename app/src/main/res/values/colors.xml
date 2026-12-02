@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Color institucional principal -->
+    <color name="uteq_verde">#1E7B34</color>
+
+    <!-- Colores oficiales de cada categoría de noticia (vienen del campo datos_api) -->
+    <color name="cat_institucional">#5A884B</color>
+    <color name="cat_academica">#D3D006</color>
+    <color name="cat_investigacion">#CA9E12</color>
+    <color name="cat_social">#15633C</color>
+
+    <!-- Textos -->
+    <color name="revista_titulo">#4CAF50</color>
+    <color name="texto_titulo">#424242</color>
+    <color name="texto_secundario">#424242</color>
+    <color name="enlace">#5B3FA8</color>
+
+    <!-- Íconos -->
+    <color name="icono_azul">#4F5BD5</color>
+    <color name="youtube_rojo">#E53935</color>
+
+    <!-- Fondos y separadores -->
+    <color name="blanco">#FFFFFF</color>
+    <color name="fondo_revistas">#FDF3FB</color>
+    <color name="divisor">#E0E0E0</color>
+    <color name="placeholder">#EEEEEE</color>
+</resources>

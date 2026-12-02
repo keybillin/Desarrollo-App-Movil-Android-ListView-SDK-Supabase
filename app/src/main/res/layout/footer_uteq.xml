@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pie fijo de las 3 pantallas. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:paddingVertical="14dp"
+    android:text="@string/pie"
+    android:textColor="@color/texto_titulo"
+    android:textSize="16sp" />

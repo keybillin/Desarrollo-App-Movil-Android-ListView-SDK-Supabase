@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cabecera de Noticias: logo combinado de la UTEQ, centrado. -->
+<ImageView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="80dp"
+    android:layout_marginTop="16dp"
+    android:layout_marginBottom="8dp"
+    android:contentDescription="@string/cd_logo_uteq"
+    android:scaleType="fitCenter"
+    android:src="@drawable/logo_uteq_edu" />

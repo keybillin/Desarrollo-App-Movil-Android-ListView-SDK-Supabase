@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Estructura: cabecera fija, lista desplazable y pie fijo. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blanco"
+    android:orientation="vertical">
+
+    <include layout="@layout/header_uteq" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <ListView
+            android:id="@+id/lista"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="@color/divisor"
+            android:dividerHeight="1dp"
+            android:paddingHorizontal="12dp"
+            android:scrollbarStyle="outsideOverlay"
+            android:visibility="gone" />
+
+        <include
+            android:id="@+id/estado"
+            layout="@layout/layout_estado" />
+    </FrameLayout>
+
+    <include layout="@layout/footer_uteq" />
+</LinearLayout>
