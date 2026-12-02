@@ -11,3 +11,7 @@
 
 # Guía PDF: solo local, no se sube
 *.pdf
+
+# Guía y APK: solo locales, no se suben
+docs/guia/
+*.apk
